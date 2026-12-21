@@ -1,0 +1,9 @@
+# Repo ini hanya berisi KODE. Jangan pernah memasukkan data, PIN, atau ID rahasia.
+seed*.json
+seed-PRIBADI/
+*.xlsx
+*.xls
+*.csv
+.clasp.json
+.env
+node_modules/
